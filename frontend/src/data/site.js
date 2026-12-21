@@ -30,6 +30,7 @@ export const NAV = [
       { label: 'Training and Capacity Building', to: '/programmes#Training' },
       { label: 'GESI', to: '/programmes#gesi' },
       { label: 'SamakiLog', to: '/programmes#samakilog' },
+      {label: 'Community Environmental Education & Sustainable mineral mining', to: '/programmes#madinix'}
     ],
   },
   {
@@ -141,6 +142,37 @@ export const PROGRAMMES = [
     images: ['gendero.jpg'],
     tags: ['Gender', 'Inclusion', 'Human Rights'],
     cta: { label: 'Support GESI', href: '/contact?topic=partner' },
+  },
+  {
+    id: 'madinix',
+    badge: 'Community Environmental Education & Sustainable Mining',
+    color: 'forest',
+    title: 'Community Environmental Education and Sustainable Mineral Mining',
+  
+    summary: 'ARHICA promotes community environmental education and sustainable mineral mining through Madinix, an AI-powered Responsible Mineral Extraction and Environmental Protection Platform. The initiative seeks to bridge the gap between government regulatory institutions, environmental professionals and mining communities by improving access to reliable information on Kenyan environmental and mining laws, licensing procedures, environmental compliance, occupational safety and responsible mineral extraction. Through its AI-powered information assistant and Environmental Expert Directory, Madinix connects miners, investors, researchers and local communities with relevant knowledge and qualified environmental professionals.',
+  
+    detail: 'The programme addresses gaps in environmental awareness, regulatory knowledge and access to professional guidance within Kenya’s mining sector. It promotes responsible mineral extraction, water resource protection, biodiversity conservation, land rehabilitation and community participation in environmental protection. Through multilingual accessibility supporting Kenya’s diverse local languages, the initiative makes environmental and mining information more inclusive and accessible, particularly among artisanal and small-scale mining communities. ARHICA also seeks to strengthen collaboration with NEMA, mining institutions, county governments, registered environmental experts and other stakeholders to support community outreach, technical guidance and institutional partnerships. Initially targeting Siaya, Homa Bay and Migori counties, the programme aims to expand across Kenya and contribute to a more informed, accountable and environmentally sustainable mining sector.',
+  
+    indicators: [
+      'Mining communities reached through environmental education and awareness programmes',
+      'Miners accessing reliable information on mining laws, licensing and environmental compliance',
+      'Verified environmental professionals connected to mining communities',
+      'Community awareness and adoption of sustainable mineral extraction practices',
+      'Improved environmental protection, land rehabilitation and responsible mining practices',
+      'Institutional partnerships established to advance sustainable mining and environmental education'
+    ],
+  
+    impact: 'Informed and empowered mining communities, improved regulatory awareness, reduced environmental degradation, stronger access to environmental professionals and more sustainable mineral extraction across Kenya.',
+  
+    images: ['madinix1.png'],
+  
+    tags: ['Environmental Education', 'Sustainable Mining', 'Digital Innovation', 'Community Empowerment'],
+  
+    cta: {
+      label: 'Explore Madinix',
+      href: 'https://madinix-pg1y.vercel.app/',
+      external: true
+    },
   },
   {
     id: 'Training', badge: 'Training and Capacity Building', color: 'forest',
