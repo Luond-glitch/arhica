@@ -30,7 +30,7 @@ export const NAV = [
       { label: 'Training and Capacity Building', to: '/programmes#Training' },
       { label: 'GESI', to: '/programmes#gesi' },
       { label: 'SamakiLog', to: '/programmes#samakilog' },
-      {label: 'Community Environmental Education & Sustainable mineral mining', to: '/programmes#madinix'}
+      {label: 'Madinix', to: '/programmes#madinix'}
     ],
   },
   {
@@ -145,9 +145,9 @@ export const PROGRAMMES = [
   },
   {
     id: 'madinix',
-    badge: 'Community Environmental Education & Sustainable Mining',
+    badge: 'Madinix',
     color: 'forest',
-    title: 'Community Environmental Education and Sustainable Mineral Mining',
+    title: 'Madinix',
   
     summary: 'ARHICA promotes community environmental education and sustainable mineral mining through Madinix, an AI-powered Responsible Mineral Extraction and Environmental Protection Platform. The initiative seeks to bridge the gap between government regulatory institutions, environmental professionals and mining communities by improving access to reliable information on Kenyan environmental and mining laws, licensing procedures, environmental compliance, occupational safety and responsible mineral extraction. Through its AI-powered information assistant and Environmental Expert Directory, Madinix connects miners, investors, researchers and local communities with relevant knowledge and qualified environmental professionals.',
   
