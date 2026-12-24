@@ -14,7 +14,6 @@ function useToast() {
 
 const fmtSize = (b) => (b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.round(b / 1e3)} KB`);
 
-/** Drop-zone / button that uploads to the media library and reports back. */
 function Uploader({ onDone, accept, multiple = true, album, label = 'Drop files here or click to browse', gallery = 1, compact }) {
   const input = useRef(null);
   const [prog, setProg] = useState(null);

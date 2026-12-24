@@ -49,7 +49,6 @@ function Header() {
     return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('click', onClick); };
   }, []);
 
-  // reset when resizing up to desktop (matches the 1080px CSS breakpoint)
   useEffect(() => {
     const mq = window.matchMedia('(min-width: 1081px)');
     const on = (e) => { if (e.matches) { setOpen(false); setOpenSub(null); } };
